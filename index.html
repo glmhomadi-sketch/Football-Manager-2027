@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Manager 2027</title>
+<style>
+body {
+  margin: 0;
+  background: #101b25;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+header {
+  background: #087c50;
+  padding: 25px 10px;
+}
+h1 { margin: 5px; }
+.container { padding: 25px; }
+button {
+  display: block;
+  width: 90%;
+  max-width: 350px;
+  margin: 15px auto;
+  padding: 17px;
+  border: 0;
+  border-radius: 12px;
+  background: #087c50;
+  color: white;
+  font-size: 18px;
+}
+button:active { background: #05a66b; }
+#message {
+  margin-top: 25px;
+  color: #b7e9d2;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>⚽ Football Manager</h1>
+<p>فصل ۲۰۲۶–۲۰۲۷</p>
+</header>
+<div class="container">
+<h2>به دنیای مربیگری خوش آمدید</h2>
+<button onclick="startGame()">شروع بازی</button>
+<button onclick="showLeagues()">لیگ‌ها</button>
+<button onclick="showSettings()">تنظیمات</button>
+<p id="message">تیم رؤیایی خودت را بساز!</p>
+</div>
+<script>
+function startGame() {
+ document.getElementById("message").innerText =
+ "به زودی انتخاب باشگاه و شروع فصل فعال می‌شود!";
+}
+function showLeagues() {
+ document.getElementById("message").innerText =
+ "لیگ ایران و لیگ‌های معتبر جهان در حال آماده‌سازی هستند.";
+}
+function showSettings() {
+ document.getElementById("message").innerText =
+ "تنظیمات بازی";
+}
+</script>
+</body>
+</html>
